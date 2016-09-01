@@ -3,7 +3,7 @@ There are a variety of controlled vocabulary systems that publish unique identif
 This page will attempt to list the resources that we will use as a source for linking subject matter within TEI.
 
 ## General Numismatic Terminology
-Nomisma.org should be favored over other vocabulary systems in the topics of people, organizations, and places when annotating specific numismatic subject topics in the TEI text. Nomisma has focused primarily on ancient identifiers, but is expanding into Islamic and Medieval European. If there are topics that you feel should be covered by Nomisma identifiers, but have not yet been created, please inform Ethan Gruber. For example, the book, (http://numismatics.org/digitallibrary/ark:/53695/nnan105846)[Carolingian Coinage], may refer to kings, mints, or denominations of coinage that have not yet been defined in Nomisma.
+Nomisma.org should be favored over other vocabulary systems in the topics of people, organizations, and places when annotating specific numismatic subject topics in the TEI text. Nomisma has focused primarily on ancient identifiers, but is expanding into Islamic and Medieval European. If there are topics that you feel should be covered by Nomisma identifiers, but have not yet been created, please inform Ethan Gruber. For example, the book, [Carolingian Coinage](http://numismatics.org/digitallibrary/ark:/53695/nnan105846), may refer to kings, mints, or denominations of coinage that have not yet been defined in Nomisma.
 
 ### How to Search
 [http://nomisma.org/browse](http://nomisma.org/browse): Supports keyword search and some basic faceted filtering.
