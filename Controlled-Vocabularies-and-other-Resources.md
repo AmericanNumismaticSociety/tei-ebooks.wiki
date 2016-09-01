@@ -9,10 +9,10 @@ Nomisma.org should be favored over other vocabulary systems in the topics of peo
 [http://nomisma.org/browse](http://nomisma.org/browse): Supports keyword search and some basic faceted filtering.
 
 ### URI Examples
-[http://nomisma.org/id/augustus](http://nomisma.org/id/augustus): Roman emperor, Augustus
-[http://nomisma.org/id/umayyads](http://nomisma.org/id/umayyads): Umayyad Caliphate
-[http://nomisma.org/id/denarius](http://nomisma.org/id/denarius): Roman denarius (denomination)
-[http://nomisma.org/id/athens](http://nomisma.org/id/athens): Greek mint of Athens
+* [http://nomisma.org/id/augustus](http://nomisma.org/id/augustus): Roman emperor, Augustus
+* [http://nomisma.org/id/umayyads](http://nomisma.org/id/umayyads): Umayyad Caliphate
+* [http://nomisma.org/id/denarius](http://nomisma.org/id/denarius): Roman denarius (denomination)
+* [http://nomisma.org/id/athens](http://nomisma.org/id/athens): Greek mint of Athens
 
 ## Coin Hoards
 Coin hoards (multiple coins found in the same archaeological context) are in integral part of the study of coins. A few Roman Imperial coin hoards have Nomisma IDs, but we are lacking in this area. However, many Roman Republican Coin Hoards have identifiers in [http://numismatics.org/chrr](Coin Hoards of the Roman Republic) (CHRR), and virtually every Greek coin hoard you encounter in these ebooks will have been given an identifier in the 1973 Inventory of Greek Coin Hoards (IGCH), which is published online at [http://coinhoards.org](http://coinhoards.org).
@@ -23,5 +23,7 @@ The data and interface underlying Coin Hoards of the Roman Republic are more sop
 IGCH only has a very basic [http://coinhoards.org/browse](keyword search). You might be able to pinpoint an IGCH number by keyword search for the place name mentioned in the text (See [http://numismatics.org/digitallibrary/ark:/53695/nnan146115#d1e644](Saida Find), for example): [http://coinhoards.org/browse?q=saida](http://coinhoards.org/browse?q=saida). There are several hoards found in Saida, but the correct ID can be ascertained by checking the description for further context. If in doubt, contact Peter van Alfen.
 
 ### URI Examples
-[http://coinhoards.org/id/igch1508](IGCH 1508)
-[http://numismatics.org/chrr/id/SCU](CHRR SCU)
+* [http://coinhoards.org/id/igch1508](IGCH 1508)
+* [http://numismatics.org/chrr/id/SCU](CHRR SCU)
+
+## Coin Types
