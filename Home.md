@@ -4,3 +4,11 @@ This is the documentation wiki for TEI markup for the NEH/Mellon Open Humanities
 
 ###Entity Tagging 
  * [Controlled Vocabularies and other Resources](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Controlled-Vocabularies-and-other-Resources)
+     * Numismatic Terminologies
+         * [Nomisma.org](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/General-Numismatic-Terminology)
+         * [Coin Hoards](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Coin-Hoards)
+         * [Coin Types](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Coin-Types)
+     * [Archival Records](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Archival-Records)
+     * [People and Organizations](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/People-and-Organizations)
+     * [Geography](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Geography)
+     * [Miscellaneous Subjects: Wikidata](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Wikidata)
