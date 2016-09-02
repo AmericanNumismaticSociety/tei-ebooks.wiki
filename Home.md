@@ -12,3 +12,6 @@ This is the documentation wiki for TEI markup for the NEH/Mellon Open Humanities
      * [People and Organizations](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/People-and-Organizations)
      * [Geography](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Geography)
      * [Miscellaneous Subjects: Wikidata](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Wikidata)
+ * [Tagging People and Organizations](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Tagging-People-and-Organizations)
+ * [Tagging Places](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Tagging-Places)
+ * [Tagging other Subjects](https://github.com/AmericanNumismaticSociety/tei-ebooks/wiki/Tagging-Other-Subjects)
